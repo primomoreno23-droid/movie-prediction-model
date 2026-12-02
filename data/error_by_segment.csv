@@ -1,0 +1,39 @@
+segment,group,n,mae,ci95,bias
+actual rating,under 4,2219,1.2054,0.0378,1.1439
+actual rating,4 to 5,3358,0.7942,0.0195,0.6064
+actual rating,5 to 6,6847,0.5595,0.0101,0.2153
+actual rating,6 to 7,8731,0.4476,0.0082,-0.1608
+actual rating,7 to 8,4450,0.6423,0.0156,-0.5822
+actual rating,8 or higher,833,1.3753,0.0488,-1.3737
+IMDb votes,50 to 99,3623,0.7963,0.0224,-0.187
+IMDb votes,100 to 499,9757,0.6524,0.0116,0.2239
+IMDb votes,"500 to 1,999",6817,0.5721,0.0123,0.0501
+IMDb votes,"2k to 19,999",4808,0.6233,0.0148,-0.1236
+IMDb votes,20k or more,1433,0.6536,0.0298,-0.2399
+track record / budget,director: first film,10514,0.7178,0.0121,0.0295
+track record / budget,director: earlier films,15924,0.5989,0.0083,0.0377
+track record / budget,cast: no earlier films,1882,0.7393,0.0324,0.0412
+track record / budget,cast: earlier films,24556,0.6391,0.0071,0.0339
+track record / budget,company: no earlier films,4926,0.8261,0.0196,0.0234
+track record / budget,company: earlier films,21512,0.605,0.0072,0.037
+track record / budget,budget unknown,23558,0.6398,0.0073,0.0348
+track record / budget,budget known,2880,0.6986,0.0234,0.0316
+genre,action,2613,0.7255,0.0237,0.0678
+genre,western,160,0.7228,0.0909,0.0621
+genre,horror,3269,0.7171,0.02,0.0328
+genre,science fiction,1255,0.7125,0.0327,0.0658
+genre,fantasy,1254,0.6851,0.0341,0.0315
+genre,adventure,1308,0.6831,0.0334,-0.0297
+genre,family,1586,0.676,0.0299,-0.048
+genre,thriller,4752,0.6749,0.0165,0.0758
+genre,crime,2057,0.6707,0.0255,0.0836
+genre,animation,1050,0.6689,0.0376,-0.1305
+genre,comedy,7169,0.6676,0.0137,0.0102
+genre,music,959,0.6496,0.0378,0.0119
+genre,mystery,1419,0.6443,0.0291,0.0671
+genre,drama,11542,0.6279,0.0102,0.0545
+genre,romance,3567,0.613,0.0178,0.0002
+genre,war,392,0.6027,0.0556,0.0228
+genre,documentary,3546,0.5906,0.0193,0.048
+genre,history,991,0.5866,0.0339,0.0033
+genre,tv movie,2169,0.4879,0.018,0.0331
